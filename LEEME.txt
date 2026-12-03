@@ -1,0 +1,9 @@
+# CxC In. AZIM PER - Sistema de Cuentas por Cobrar y Pagos
+
+## Contenido del paquete
+- `cxc_azim_per.html`: Aplicación web interactiva completa y autocontenida (no requiere instalación ni conexión a servidores externos para operar).
+
+## Cómo usar
+1. Extrae los archivos de este ZIP en cualquier carpeta de tu computadora o dispositivo.
+2. Haz doble clic sobre `cxc_azim_per.html` para abrirlo directamente en Google Chrome, Microsoft Edge, Brave o Safari.
+3. Tus datos se guardan automáticamente en el navegador (`localStorage`), y puedes descargar respaldos en formato JSON o exportar la cartera a CSV, imagen PNG o PDF desde la interfaz.
