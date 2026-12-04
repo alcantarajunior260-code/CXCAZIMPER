@@ -1,9 +1,15 @@
 # CxC In. AZIM PER - Sistema de Cuentas por Cobrar y Pagos
 
-## Contenido del paquete
-- `cxc_azim_per.html`: Aplicación web interactiva completa y autocontenida (no requiere instalación ni conexión a servidores externos para operar).
+## Contenido
+- index.html: aplicación web autocontenida (no requiere instalación).
 
-## Cómo usar
-1. Extrae los archivos de este ZIP en cualquier carpeta de tu computadora o dispositivo.
-2. Haz doble clic sobre `cxc_azim_per.html` para abrirlo directamente en Google Chrome, Microsoft Edge, Brave o Safari.
-3. Tus datos se guardan automáticamente en el navegador (`localStorage`), y puedes descargar respaldos en formato JSON o exportar la cartera a CSV, imagen PNG o PDF desde la interfaz.
+## Uso
+1. Abre index.html en Chrome, Edge, Brave o Safari.
+2. Los datos se guardan en el navegador (localStorage) y puedes exportar respaldos JSON, CSV, PNG o PDF.
+
+## Sincronización entre dispositivos (GitHub)
+1. Crea un repositorio privado y un token fine-grained con permiso Contents: Read and write solo sobre ese repositorio.
+2. En la pestaña GitHub registra token, usuario, repositorio, rama y ruta del JSON, y pulsa "Registrar y sincronizar".
+3. Repite el paso 2 en cada dispositivo (teléfono, laptop). El token se guarda por navegador.
+   Alternativa: completa GITHUB_CONFIG dentro del archivo (solo si el archivo es privado).
+4. La sincronización es automática: al abrir, cada 20 segundos, al volver a la pestaña y tras cada cambio.
