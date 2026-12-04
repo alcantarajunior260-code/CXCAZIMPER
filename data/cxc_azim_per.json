@@ -1,22 +1,7 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-04T17:30:50.895Z",
-  "documents": [
-    {
-      "id": "doc-1796405449437",
-      "docType": "Factura",
-      "docNumber": "0501",
-      "client": "Hipermercado Paramo",
-      "issueDate": "2026-12-04",
-      "creditDays": 15,
-      "dueDate": "2026-12-19",
-      "baseUsd": 150,
-      "ivaPct": 16,
-      "ivaUsd": 24,
-      "totalUsd": 174,
-      "saleBcvRate": 935.48
-    }
-  ],
+  "savedAt": "2026-12-04T17:32:13.878Z",
+  "documents": [],
   "payments": [],
   "deleted": {
     "doc-1": 1796400207810,
@@ -25,7 +10,8 @@
     "doc-4": 1796400207810,
     "pay-1": 1796400207810,
     "pay-2": 1796400207810,
-    "pay-3": 1796400207810
+    "pay-3": 1796400207810,
+    "doc-1796405449437": 1796405532725
   },
   "bcvCache": {
     "2026-11-01": 45.1,
