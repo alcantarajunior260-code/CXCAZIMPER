@@ -1,6 +1,6 @@
 {
   "displayCurrency": "USD",
-  "globalBcvRate": 934.2954,
+  "globalBcvRate": 50.25,
   "bcvCache": {
     "2026-11-01": 45.1,
     "2026-11-05": 45.65,
@@ -11,15 +11,113 @@
     "2026-11-24": 48.5,
     "2026-11-26": 49.1,
     "2026-11-28": 49.6,
-    "2026-11-30": 50.25,
-    "2026-12-03": 934.2954,
-    "2026-12-01": 934.2954
+    "2026-11-30": 50.25
   },
   "dashboardFilter": {
     "from": "",
     "to": "",
     "label": "Todo el historial"
   },
-  "documents": [],
-  "payments": []
+  "documents": [
+    {
+      "id": "doc-1",
+      "docType": "Factura",
+      "docNumber": "FAC-00101",
+      "client": "Comercializadora El Avila C.A.",
+      "issueDate": "2026-11-05",
+      "creditDays": 15,
+      "dueDate": "2026-11-20",
+      "baseUsd": 1000,
+      "ivaPct": 16,
+      "ivaUsd": 160,
+      "totalUsd": 1160,
+      "saleBcvRate": 45.65
+    },
+    {
+      "id": "doc-2",
+      "docType": "Factura",
+      "docNumber": "FAC-00102",
+      "client": "Inversiones Caribe Sur",
+      "issueDate": "2026-11-10",
+      "creditDays": 15,
+      "dueDate": "2026-11-25",
+      "baseUsd": 800,
+      "ivaPct": 16,
+      "ivaUsd": 128,
+      "totalUsd": 928,
+      "saleBcvRate": 46.2
+    },
+    {
+      "id": "doc-3",
+      "docType": "Nota de Entrega",
+      "docNumber": "NE-00084",
+      "client": "Bodegón La Hacienda",
+      "issueDate": "2026-11-18",
+      "creditDays": 10,
+      "dueDate": "2026-11-28",
+      "baseUsd": 650,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 650,
+      "saleBcvRate": 47.3
+    },
+    {
+      "id": "doc-4",
+      "docType": "Factura",
+      "docNumber": "FAC-00103",
+      "client": "Distribuidora Metropolitana",
+      "issueDate": "2026-11-24",
+      "creditDays": 21,
+      "dueDate": "2026-12-15",
+      "baseUsd": 1200,
+      "ivaPct": 16,
+      "ivaUsd": 192,
+      "totalUsd": 1392,
+      "saleBcvRate": 48.5
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1",
+      "docId": "doc-1",
+      "date": "2026-11-15",
+      "method": "Pago Móvil (Bs.)",
+      "inputCurrency": "VES",
+      "inputAmount": 46850,
+      "rate": 46.85,
+      "appliedUsd": 1000,
+      "ivaRetentionPct": 75,
+      "ivaRetentionVoucher": "RET-202611-001",
+      "ivaRetentionUsd": 120,
+      "ref": "PM-884120"
+    },
+    {
+      "id": "pay-2",
+      "docId": "doc-1",
+      "date": "2026-11-26",
+      "method": "Diferencial Cambiario",
+      "inputCurrency": "USD",
+      "inputAmount": 40,
+      "rate": 49.1,
+      "appliedUsd": 40,
+      "ivaRetentionPct": 0,
+      "ivaRetentionVoucher": "",
+      "ivaRetentionUsd": 0,
+      "ref": "AJ-DIF-001"
+    },
+    {
+      "id": "pay-3",
+      "docId": "doc-2",
+      "date": "2026-11-26",
+      "method": "Transferencia Bancaria (Bs.)",
+      "inputCurrency": "VES",
+      "inputAmount": 39280,
+      "rate": 49.1,
+      "appliedUsd": 800,
+      "ivaRetentionPct": 0,
+      "ivaRetentionVoucher": "",
+      "ivaRetentionUsd": 0,
+      "ref": "TRF-552190"
+    }
+  ]
 }
