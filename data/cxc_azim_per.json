@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T03:09:02.683Z",
+  "savedAt": "2026-12-05T03:10:15.200Z",
   "documents": [
+    {
+      "id": "doc-1796440213640",
+      "docType": "Nota de Entrega",
+      "docNumber": "397",
+      "client": "FRIGORÍFICO MAYOR",
+      "issueDate": "2026-11-27",
+      "creditDays": 15,
+      "dueDate": "2026-12-12",
+      "baseUsd": 185,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 185,
+      "saleBcvRate": 926.36
+    },
     {
       "id": "doc-1796440141063",
       "docType": "Nota de Entrega",
