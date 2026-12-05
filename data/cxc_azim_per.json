@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T02:43:07.725Z",
+  "savedAt": "2026-12-05T02:44:25.636Z",
   "documents": [
+    {
+      "id": "doc-1796438664082",
+      "docType": "Nota de Entrega",
+      "docNumber": "381",
+      "client": "COMERCIALIZADORA LA PARADA",
+      "issueDate": "2026-11-19",
+      "creditDays": 21,
+      "dueDate": "2026-12-10",
+      "baseUsd": 619,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 619,
+      "saleBcvRate": 917.78
+    },
     {
       "id": "doc-1796438586199",
       "docType": "Nota de Entrega",
