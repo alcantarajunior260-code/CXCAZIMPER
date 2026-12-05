@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T02:52:27.054Z",
+  "savedAt": "2026-12-05T02:53:30.917Z",
   "documents": [
+    {
+      "id": "doc-1796439209372",
+      "docType": "Nota de Entrega",
+      "docNumber": "385",
+      "client": "BELLA MORE 2029",
+      "issueDate": "2026-11-21",
+      "creditDays": 15,
+      "dueDate": "2026-12-06",
+      "baseUsd": 385,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 385,
+      "saleBcvRate": 918.77
+    },
     {
       "id": "doc-1796439145492",
       "docType": "Nota de Entrega",
