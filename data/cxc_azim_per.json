@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T03:16:23.727Z",
+  "savedAt": "2026-12-05T03:17:29.482Z",
   "documents": [
+    {
+      "id": "doc-1796440647775",
+      "docType": "Nota de Entrega",
+      "docNumber": "385",
+      "client": "BELLA MORA 2029",
+      "issueDate": "2026-11-21",
+      "creditDays": 15,
+      "dueDate": "2026-12-06",
+      "baseUsd": 2387,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 2387,
+      "saleBcvRate": 918.77
+    },
     {
       "id": "doc-1796440305268",
       "docType": "Nota de Entrega",
