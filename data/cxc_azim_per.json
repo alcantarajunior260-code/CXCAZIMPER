@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T02:40:02.541Z",
+  "savedAt": "2026-12-05T02:40:38.820Z",
   "documents": [
+    {
+      "id": "doc-1796438437249",
+      "docType": "Nota de Entrega",
+      "docNumber": "378",
+      "client": "COMERCIALIZADORA REZZ GONCALVES",
+      "issueDate": "2026-11-19",
+      "creditDays": 21,
+      "dueDate": "2026-12-10",
+      "baseUsd": 143,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 143,
+      "saleBcvRate": 917.78
+    },
     {
       "id": "doc-1796438280452",
       "docType": "Nota de Entrega",
@@ -319,6 +333,6 @@
     "2026-12-09": 935.4819,
     "2026-11-12": 904.45,
     "2026-11-16": 914.02,
-    "2026-11-19": 935.4819
+    "2026-11-19": 917.78
   }
 }
