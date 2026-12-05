@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T01:46:11.343Z",
+  "savedAt": "2026-12-05T01:47:08.067Z",
   "documents": [
+    {
+      "id": "doc-1796435227800",
+      "docType": "Nota de Entrega",
+      "docNumber": "362",
+      "client": "CLAUDIO",
+      "issueDate": "2026-11-09",
+      "creditDays": 15,
+      "dueDate": "2026-11-24",
+      "baseUsd": 173,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 173,
+      "saleBcvRate": 897.54
+    },
     {
       "id": "doc-1796435143449",
       "docType": "Nota de Entrega",
