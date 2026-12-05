@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T02:27:55.094Z",
+  "savedAt": "2026-12-05T02:29:56.475Z",
   "documents": [
+    {
+      "id": "doc-1796437794954",
+      "docType": "Nota de Entrega",
+      "docNumber": "369",
+      "client": "EL NUEVO MERCADO DE PETARE",
+      "issueDate": "2026-11-12",
+      "creditDays": 15,
+      "dueDate": "2026-11-27",
+      "baseUsd": 793,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 793,
+      "saleBcvRate": 904.45
+    },
     {
       "id": "doc-1796437673565",
       "docType": "Nota de Entrega",
