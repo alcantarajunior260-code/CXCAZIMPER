@@ -1,6 +1,6 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T01:58:27.876Z",
+  "savedAt": "2026-12-05T01:58:35.573Z",
   "documents": [
     {
       "id": "doc-1796435713198",
@@ -14,20 +14,6 @@
       "ivaPct": 0,
       "ivaUsd": 0,
       "totalUsd": 117,
-      "saleBcvRate": 904.45
-    },
-    {
-      "id": "doc-1796435580492",
-      "docType": "Nota de Entrega",
-      "docNumber": "366",
-      "client": "COMERCIALIZADORA LA PARADA",
-      "issueDate": "2026-11-12",
-      "creditDays": 15,
-      "dueDate": "2026-11-27",
-      "baseUsd": 329,
-      "ivaPct": 0,
-      "ivaUsd": 0,
-      "totalUsd": 329,
       "saleBcvRate": 904.45
     },
     {
@@ -153,7 +139,8 @@
     "pay-2": 1796400207810,
     "pay-3": 1796400207810,
     "doc-1796405449437": 1796405532725,
-    "doc-1796435387907": 1796435906330
+    "doc-1796435387907": 1796435906330,
+    "doc-1796435580492": 1796435914002
   },
   "bcvCache": {
     "2026-11-01": 45.1,
