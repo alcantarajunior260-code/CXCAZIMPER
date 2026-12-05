@@ -1,6 +1,6 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T01:55:14.762Z",
+  "savedAt": "2026-12-05T01:58:27.876Z",
   "documents": [
     {
       "id": "doc-1796435713198",
@@ -28,20 +28,6 @@
       "ivaPct": 0,
       "ivaUsd": 0,
       "totalUsd": 329,
-      "saleBcvRate": 904.45
-    },
-    {
-      "id": "doc-1796435387907",
-      "docType": "Nota de Entrega",
-      "docNumber": "365",
-      "client": "COMERCIALIZADO TA REZZ GONCALVES",
-      "issueDate": "2026-11-12",
-      "creditDays": 15,
-      "dueDate": "2026-11-27",
-      "baseUsd": 315,
-      "ivaPct": 0,
-      "ivaUsd": 0,
-      "totalUsd": 315,
       "saleBcvRate": 904.45
     },
     {
@@ -166,7 +152,8 @@
     "pay-1": 1796400207810,
     "pay-2": 1796400207810,
     "pay-3": 1796400207810,
-    "doc-1796405449437": 1796405532725
+    "doc-1796405449437": 1796405532725,
+    "doc-1796435387907": 1796435906330
   },
   "bcvCache": {
     "2026-11-01": 45.1,
