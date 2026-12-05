@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-05T02:51:44.462Z",
+  "savedAt": "2026-12-05T02:52:27.054Z",
   "documents": [
+    {
+      "id": "doc-1796439145492",
+      "docType": "Nota de Entrega",
+      "docNumber": "384",
+      "client": "NUALA INTERIOR DEL PAIS",
+      "issueDate": "2026-11-21",
+      "creditDays": 15,
+      "dueDate": "2026-12-06",
+      "baseUsd": 3386,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 3386,
+      "saleBcvRate": 918.77
+    },
     {
       "id": "doc-1796438721251",
       "docType": "Nota de Entrega",
@@ -390,6 +404,6 @@
     "2026-11-12": 904.45,
     "2026-11-16": 914.02,
     "2026-11-19": 917.78,
-    "2026-11-21": 935.4819
+    "2026-11-21": 918.77
   }
 }
