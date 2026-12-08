@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-08T01:36:10.852Z",
+  "savedAt": "2026-12-08T01:39:50.715Z",
   "documents": [
+    {
+      "id": "doc-1796693989104",
+      "docType": "Nota de Entrega",
+      "docNumber": "0400",
+      "client": "FRIGORÍFICO EL BAMBU",
+      "issueDate": "2026-12-02",
+      "creditDays": 15,
+      "dueDate": "2026-12-17",
+      "baseUsd": 925,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 925,
+      "saleBcvRate": 932.09
+    },
     {
       "id": "doc-1796693769205",
       "docType": "Nota de Entrega",
