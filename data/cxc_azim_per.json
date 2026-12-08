@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-08T01:52:37.767Z",
+  "savedAt": "2026-12-08T01:56:42.821Z",
   "documents": [
+    {
+      "id": "doc-1796695001135",
+      "docType": "Nota de Entrega",
+      "docNumber": "0408",
+      "client": "GUILLO",
+      "issueDate": "2026-12-05",
+      "creditDays": 15,
+      "dueDate": "2026-12-20",
+      "baseUsd": 58.5,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 58.5,
+      "saleBcvRate": 935.48
+    },
     {
       "id": "doc-1796694755926",
       "docType": "Nota de Entrega",
