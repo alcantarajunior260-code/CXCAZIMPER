@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-08T01:48:01.274Z",
+  "savedAt": "2026-12-08T01:52:37.767Z",
   "documents": [
+    {
+      "id": "doc-1796694755926",
+      "docType": "Nota de Entrega",
+      "docNumber": "0407",
+      "client": "EL CAMPESTRE",
+      "issueDate": "2026-12-05",
+      "creditDays": 15,
+      "dueDate": "2026-12-20",
+      "baseUsd": 616.7,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 616.7,
+      "saleBcvRate": 935.48
+    },
     {
       "id": "doc-1796694479489",
       "docType": "Nota de Entrega",
@@ -758,7 +772,7 @@
     "2026-11-19": 917.78,
     "2026-11-21": 918.77,
     "2026-11-27": 926.36,
-    "2026-12-05": 935.4819,
+    "2026-12-05": 935.48,
     "2026-12-07": 936.35
   }
 }
