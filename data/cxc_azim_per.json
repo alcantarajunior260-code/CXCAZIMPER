@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-08T01:24:05.415Z",
+  "savedAt": "2026-12-08T01:36:10.852Z",
   "documents": [
+    {
+      "id": "doc-1796693769205",
+      "docType": "Nota de Entrega",
+      "docNumber": "0399",
+      "client": "TACHEVERE SHOP C. A",
+      "issueDate": "2026-12-01",
+      "creditDays": 15,
+      "dueDate": "2026-12-16",
+      "baseUsd": 208,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 208,
+      "saleBcvRate": 934.3
+    },
     {
       "id": "doc-1796440647775",
       "docType": "Nota de Entrega",
@@ -661,7 +675,7 @@
     "2026-11-28": 49.6,
     "2026-11-30": 50.25,
     "2026-12-03": 934.2954,
-    "2026-12-01": 934.2954,
+    "2026-12-01": 934.3,
     "2026-12-04": 935.48,
     "2026-12-02": 932.09,
     "2026-12-28": 935.4819,
