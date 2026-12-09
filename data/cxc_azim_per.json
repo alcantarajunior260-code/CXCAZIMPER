@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-09T22:08:02.023Z",
+  "savedAt": "2026-12-09T22:09:54.439Z",
   "documents": [
+    {
+      "id": "doc-1796854192831",
+      "docType": "Nota de Entrega",
+      "docNumber": "0403",
+      "client": "FRIGORÍFICO JUERIS",
+      "issueDate": "2026-12-09",
+      "creditDays": 21,
+      "dueDate": "2026-12-30",
+      "baseUsd": 360,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 360,
+      "saleBcvRate": 935.48
+    },
     {
       "id": "doc-1796854080427",
       "docType": "Nota de Entrega",
@@ -907,7 +921,7 @@
     "2026-01-28": 935.4819,
     "2026-06-17": 596.78,
     "2026-11-09": 897.54,
-    "2026-12-09": 937.35,
+    "2026-12-09": 935.48,
     "2026-11-12": 904.45,
     "2026-11-16": 914.02,
     "2026-11-19": 917.78,
