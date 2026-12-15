@@ -1,6 +1,6 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-15T16:20:51.924Z",
+  "savedAt": "2026-12-15T16:23:37.123Z",
   "documents": [
     {
       "id": "doc-1797041166959",
@@ -858,6 +858,20 @@
     }
   ],
   "payments": [
+    {
+      "id": "pay-1797351815498",
+      "docId": "doc-1796438514547",
+      "date": "2026-12-14",
+      "method": "Transferencia Bancaria (Bs.)",
+      "inputCurrency": "VES",
+      "inputAmount": 211398.75,
+      "rate": 939.56,
+      "appliedUsd": 225,
+      "ivaRetentionPct": 0,
+      "ivaRetentionVoucher": "",
+      "ivaRetentionUsd": 0,
+      "ref": "20486729465"
+    },
     {
       "id": "pay-1797351650362",
       "docId": "doc-1796438664082",
