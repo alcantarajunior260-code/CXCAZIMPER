@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-18T01:22:29.965Z",
+  "savedAt": "2026-12-18T01:26:50.761Z",
   "documents": [
+    {
+      "id": "doc-1797557209159",
+      "docType": "Factura",
+      "docNumber": "0532",
+      "client": "DISTRIBUIDORA AMOFER",
+      "issueDate": "2026-12-17",
+      "creditDays": 15,
+      "dueDate": "2027-01-01",
+      "baseUsd": 270.96,
+      "ivaPct": 16,
+      "ivaUsd": 43.35,
+      "totalUsd": 314.31,
+      "saleBcvRate": 939.92
+    },
     {
       "id": "doc-1797041166959",
       "docType": "Nota de Entrega",
@@ -1187,6 +1201,6 @@
     "2026-12-10": 938.4,
     "2026-12-14": 939.56,
     "2026-12-15": 939.5581,
-    "2026-12-17": 939.9151
+    "2026-12-17": 939.92
   }
 }
