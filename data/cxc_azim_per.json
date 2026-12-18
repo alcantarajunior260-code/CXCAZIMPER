@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-18T02:33:25.123Z",
+  "savedAt": "2026-12-18T02:37:41.296Z",
   "documents": [
+    {
+      "id": "doc-1797561459464",
+      "docType": "Factura",
+      "docNumber": "0521",
+      "client": "LEONASDE LOS GUAJIROS C.A",
+      "issueDate": "2026-12-16",
+      "creditDays": 15,
+      "dueDate": "2026-12-31",
+      "baseUsd": 197.99,
+      "ivaPct": 16,
+      "ivaUsd": 31.68,
+      "totalUsd": 229.67,
+      "saleBcvRate": 939.76
+    },
     {
       "id": "doc-1797561203652",
       "docType": "Factura",
