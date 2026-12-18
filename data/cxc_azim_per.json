@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-18T02:28:40.236Z",
+  "savedAt": "2026-12-18T02:33:25.123Z",
   "documents": [
+    {
+      "id": "doc-1797561203652",
+      "docType": "Factura",
+      "docNumber": "0519",
+      "client": "BELLA MORA 2029",
+      "issueDate": "2026-12-16",
+      "creditDays": 15,
+      "dueDate": "2026-12-31",
+      "baseUsd": 307.99,
+      "ivaPct": 16,
+      "ivaUsd": 49.28,
+      "totalUsd": 357.27,
+      "saleBcvRate": 939.76
+    },
     {
       "id": "doc-1797560918758",
       "docType": "Factura",
