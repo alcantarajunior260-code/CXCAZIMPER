@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-18T02:54:56.119Z",
+  "savedAt": "2026-12-18T02:55:34.470Z",
   "documents": [
+    {
+      "id": "doc-1797562533007",
+      "docType": "Factura",
+      "docNumber": "0535",
+      "client": "GRAVINIL S.A",
+      "issueDate": "2026-12-17",
+      "creditDays": 15,
+      "dueDate": "2027-01-01",
+      "baseUsd": 674.72,
+      "ivaPct": 16,
+      "ivaUsd": 107.96,
+      "totalUsd": 782.68,
+      "saleBcvRate": 939.92
+    },
     {
       "id": "doc-1797561731711",
       "docType": "Factura",
