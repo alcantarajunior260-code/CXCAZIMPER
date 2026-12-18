@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-18T01:33:38.070Z",
+  "savedAt": "2026-12-18T01:36:04.755Z",
   "documents": [
+    {
+      "id": "doc-1797557763241",
+      "docType": "Factura",
+      "docNumber": "0528",
+      "client": "PRINCESA LINGERIE C.A",
+      "issueDate": "2026-12-16",
+      "creditDays": 15,
+      "dueDate": "2026-12-31",
+      "baseUsd": 122,
+      "ivaPct": 16,
+      "ivaUsd": 19.52,
+      "totalUsd": 141.52,
+      "saleBcvRate": 939.76
+    },
     {
       "id": "doc-1797557615994",
       "docType": "Factura",
