@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-22T01:58:28.705Z",
+  "savedAt": "2026-12-22T02:10:00.758Z",
   "documents": [
+    {
+      "id": "doc-1797905399308",
+      "docType": "Nota de Entrega",
+      "docNumber": "0415",
+      "client": "REPRESENTACIONES PALIX",
+      "issueDate": "2026-12-18",
+      "creditDays": 15,
+      "dueDate": "2027-01-02",
+      "baseUsd": 1991.5,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 1991.5,
+      "saleBcvRate": 940.77
+    },
     {
       "id": "doc-1797562941710",
       "docType": "Factura",
@@ -1531,7 +1545,7 @@
     "2026-12-23": 939.9151,
     "2026-11-23": 919.82,
     "2026-12-11": 939.32,
-    "2026-12-18": 940.7704,
+    "2026-12-18": 940.77,
     "2026-11-25": 940.77,
     "2026-12-21": 947.4028
   }
