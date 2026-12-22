@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-22T03:31:59.408Z",
+  "savedAt": "2026-12-22T03:33:18.318Z",
   "documents": [
+    {
+      "id": "doc-1797910396851",
+      "docType": "Factura",
+      "docNumber": "0542",
+      "client": "SUPERMERCADO 3 DE SEPTIEMBRE",
+      "issueDate": "2026-12-19",
+      "creditDays": 30,
+      "dueDate": "2027-01-18",
+      "baseUsd": 720.38,
+      "ivaPct": 16,
+      "ivaUsd": 115.26,
+      "totalUsd": 835.64,
+      "saleBcvRate": 947.4
+    },
     {
       "id": "doc-1797910253260",
       "docType": "Factura",
@@ -1787,6 +1801,6 @@
     "2026-12-18": 940.77,
     "2026-11-25": 940.77,
     "2026-12-21": 947.4028,
-    "2026-12-19": 947.4028
+    "2026-12-19": 947.4
   }
 }
