@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-22T03:33:18.318Z",
+  "savedAt": "2026-12-22T03:35:39.954Z",
   "documents": [
+    {
+      "id": "doc-1797910538499",
+      "docType": "Factura",
+      "docNumber": "0544",
+      "client": "COMERCIALIZADORA CENTRO GUARENAS C.A",
+      "issueDate": "2026-12-21",
+      "creditDays": 30,
+      "dueDate": "2027-01-20",
+      "baseUsd": 2368.58,
+      "ivaPct": 16,
+      "ivaUsd": 378.97,
+      "totalUsd": 2747.55,
+      "saleBcvRate": 947.4
+    },
     {
       "id": "doc-1797910396851",
       "docType": "Factura",
@@ -1800,7 +1814,7 @@
     "2026-12-11": 939.32,
     "2026-12-18": 940.77,
     "2026-11-25": 940.77,
-    "2026-12-21": 947.4028,
+    "2026-12-21": 947.4,
     "2026-12-19": 947.4
   }
 }
