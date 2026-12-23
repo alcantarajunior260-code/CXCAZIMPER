@@ -1,6 +1,6 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-23T14:07:23.080Z",
+  "savedAt": "2026-12-23T14:18:19.813Z",
   "documents": [
     {
       "id": "doc-1798034841523",
@@ -1362,6 +1362,20 @@
     }
   ],
   "payments": [
+    {
+      "id": "pay-1798035498354",
+      "docId": "doc-1797910396851",
+      "date": "2026-12-22",
+      "method": "Diferencial Cambiario",
+      "inputCurrency": "USD",
+      "inputAmount": 25.07,
+      "rate": 948.46,
+      "appliedUsd": 25.07,
+      "ivaRetentionPct": 0,
+      "ivaRetentionVoucher": "",
+      "ivaRetentionUsd": 0,
+      "ref": "dsct542"
+    },
     {
       "id": "pay-1798032064618",
       "docId": "doc-1796439831787",
