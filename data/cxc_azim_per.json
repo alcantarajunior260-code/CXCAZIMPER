@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-23T13:16:20.075Z",
+  "savedAt": "2026-12-23T13:17:54.803Z",
   "documents": [
+    {
+      "id": "doc-1798031873179",
+      "docType": "Factura",
+      "docNumber": "0549",
+      "client": "REINA LINGERIE C.A",
+      "issueDate": "2026-12-22",
+      "creditDays": 15,
+      "dueDate": "2027-01-06",
+      "baseUsd": 2387,
+      "ivaPct": 16,
+      "ivaUsd": 381.92,
+      "totalUsd": 2768.92,
+      "saleBcvRate": 948.46
+    },
     {
       "id": "doc-1797911525617",
       "docType": "Factura",
