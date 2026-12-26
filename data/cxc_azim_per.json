@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-26T16:12:36.305Z",
+  "savedAt": "2026-12-26T16:14:38.216Z",
   "documents": [
+    {
+      "id": "doc-1798301676695",
+      "docType": "Nota de Entrega",
+      "docNumber": "0434",
+      "client": "DANNYS SANCHEZ",
+      "issueDate": "2026-12-23",
+      "creditDays": 15,
+      "dueDate": "2027-01-07",
+      "baseUsd": 3721,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 3721,
+      "saleBcvRate": 939.92
+    },
     {
       "id": "doc-1798301554837",
       "docType": "Nota de Entrega",
