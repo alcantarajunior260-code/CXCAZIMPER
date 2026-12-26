@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-26T16:05:01.512Z",
+  "savedAt": "2026-12-26T16:06:48.678Z",
   "documents": [
+    {
+      "id": "doc-1798301207161",
+      "docType": "Factura",
+      "docNumber": "0554",
+      "client": "HIPERMERCADO PARAMO C.A",
+      "issueDate": "2026-12-26",
+      "creditDays": 30,
+      "dueDate": "2027-01-25",
+      "baseUsd": 8000,
+      "ivaPct": 16,
+      "ivaUsd": 1280,
+      "totalUsd": 9280,
+      "saleBcvRate": 948.97
+    },
     {
       "id": "doc-1798300831632",
       "docType": "Factura",
