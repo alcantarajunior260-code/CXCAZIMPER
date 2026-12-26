@@ -1,7 +1,21 @@
 {
   "app": "cxc_azim_per",
-  "savedAt": "2026-12-26T16:17:46.026Z",
+  "savedAt": "2026-12-26T16:19:13.554Z",
   "documents": [
+    {
+      "id": "doc-1798301952027",
+      "docType": "Nota de Entrega",
+      "docNumber": "0439",
+      "client": "FRIGORÍFICO PETAREÑO",
+      "issueDate": "2026-12-23",
+      "creditDays": 21,
+      "dueDate": "2027-01-13",
+      "baseUsd": 102,
+      "ivaPct": 0,
+      "ivaUsd": 0,
+      "totalUsd": 102,
+      "saleBcvRate": 939.92
+    },
     {
       "id": "doc-1798301864505",
       "docType": "Nota de Entrega",
